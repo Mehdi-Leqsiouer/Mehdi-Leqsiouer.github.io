@@ -124,24 +124,21 @@
                         <img src="./assets/logos/servier.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Servier">
                         Senior Data Engineer @ Servier
                     </h3>
-                    <p class="text-slate-300 font-medium text-sm">Finance Data Factory - Global Finance DataHub (GCP)</p>
+                    <p class="text-slate-300 font-medium text-sm">Finance &amp; Corporate Data Factory - Enterprise Data Platform &amp; Data/AI Applications (GCP)</p>
                     <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
-                        <li>Built and deployed ingestion pipelines centralizing global financial data (including <strong class="text-slate-200">SAP S/4HANA &amp; SAP ECC</strong>) into BigQuery and GCS.</li>
-                        <li>Set up and optimized workflows using <strong class="text-slate-200">Argo Workflows</strong> on Kubernetes (GKE).</li>
-                        <li>Automated multi-project environments with <strong class="text-slate-200">Terraform</strong> and CI/CD.</li>
-                        <li>Worked with Finance teams on data quality, lineage (<strong class="text-slate-200">DataHub</strong>), and modelling (<strong class="text-slate-200">dbt</strong>).</li>
+                        <li>Designed and industrialized the Finance &amp; Corporate data platform on GCP (BigQuery, GCS, GKE, Cloud Run), integrating ERP data (<strong class="text-slate-200">SAP S/4HANA &amp; ECC via Fivetran</strong>), financial/business APIs (Salesforce, S&amp;P Global, PitchBook), SFTP, and SharePoint (Microsoft Graph API, Scala/Python).</li>
+                        <li>Orchestrated production workflows on <strong class="text-slate-200">Argo Workflows / GKE</strong>, contributed to shared platform tooling (DAG generator, generic API connectors, GitLab CI templates), and maintained <strong class="text-slate-200">6+ dbt projects</strong> (layered modelling, Analytics Hub, BigQuery FinOps).</li>
+                        <li>Built and operated end-to-end Data/AI applications (retrieval and entity resolution pipelines, Python/Cloud Run backends, <strong class="text-slate-200">Firestore</strong>, Apigee exposure).</li>
+                        <li>Cloud security, IaC, and observability: multi-project <strong class="text-slate-200">Terraform</strong> (shared modules, <strong class="text-slate-200">VPC Service Controls</strong>, dataset-level IAM, PAM/JIT), Grafana monitoring/alerting as code, OpenTelemetry tracing, and SonarCloud quality gates.</li>
                     </ul>
-                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
-                        Key results: 25+ Argo / dbt pipelines in production, SAP flows centralized across 30+ subsidiaries, provisioning cut under 30 min with Terraform.
-                    </p>
                     <div class="flex flex-wrap gap-2 pt-1 text-xs">
-                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">GCP (BigQuery, GCS, GKE)</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">GCP (BigQuery, Cloud Run, GKE, Firestore)</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Terraform / VPC-SC / PAM</span>
                         <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Argo Workflows</span>
-                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Terraform</span>
-                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">dbt</span>
-                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">DataHub</span>
-                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">SAP S/4HANA &amp; ECC</span>
-                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Python / PySpark</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">dbt / Analytics Hub</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Fivetran / SAP</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Python / Scala</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Grafana / OpenTelemetry</span>
                     </div>
                 </div>
             </div>
@@ -304,19 +301,19 @@
                 <div class="card p-7 rounded-xl">
                     <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Cloud &amp; Data Platforms</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
-                        GCP (BigQuery, Dataflow, Composer, Cloud Run, Pub/Sub, Vertex AI, GKE, GCS, IAM), AWS (S3, DocumentDB, ECR), Microsoft Azure, Databricks, Snowflake, SAP (S/4HANA, ECC).
+                        GCP (BigQuery, Analytics Hub, Dataflow, Composer, Cloud Run, Pub/Sub, Vertex AI, GKE, Firestore, GCS, IAM, VPC-SC, PAM), AWS, Microsoft Azure, Databricks, Snowflake, Fivetran, SAP (S/4HANA, ECC).
                     </p>
                 </div>
                 <div class="card p-7 rounded-xl">
-                    <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Orchestration, IaC &amp; DevOps</h3>
+                    <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Orchestration, IaC &amp; Observability</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
-                        Terraform (multi-project IaC, Shared VPC, VPC-SC), Argo Workflows, Apache Airflow, dbt, Kubernetes, Docker, ArgoCD, GitLab CI/CD, GitHub Actions, Grafana, DataHub.
+                        Terraform (multi-project IaC, shared modules, Shared VPC, VPC-SC), Argo Workflows, Apache Airflow, dbt, Kubernetes, Docker, ArgoCD, GitLab CI/CD, GitHub Actions, Grafana as Code, OpenTelemetry, SonarCloud, Apigee.
                     </p>
                 </div>
                 <div class="card p-7 rounded-xl">
                     <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Engineering &amp; Data Processing</h3>
                     <p class="text-slate-300 text-sm leading-relaxed">
-                        Python (PySpark, Pandas, Apache Beam, FastAPI, Kedro, pytest), Advanced SQL &amp; PL/SQL, Apache Spark, Apache Kafka, Java / Spring Boot, NoSQL (MongoDB, Elasticsearch).
+                        Python (PySpark, Pandas, Apache Beam, FastAPI, Kedro, pytest), Advanced SQL &amp; PL/SQL, Scala, Apache Spark, Apache Kafka, Java / Spring Boot, NoSQL (Firestore, MongoDB, Elasticsearch).
                     </p>
                 </div>
             </div>
