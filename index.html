@@ -3,237 +3,351 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mehdi Leqsiouer | Senior Data Engineer GCP | Freelance</title>
+    <title>Mehdi Leqsiouer | Senior / Lead Data Engineer</title>
+    <meta name="description" content="Senior / Lead Data Engineer based in Paris with 7+ years of experience building cloud data platforms on GCP, AWS, and Azure (BigQuery, dbt, Terraform, Kubernetes, Airflow, Argo Workflows).">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mehdi-leqsiouer.github.io/">
+    <meta property="og:title" content="Mehdi Leqsiouer | Senior / Lead Data Engineer">
+    <meta property="og:description" content="7+ years building and operating cloud data platforms for major enterprises (Servier, L'Oréal, Orange, Sanofi, Bpifrance, Nokia).">
+    <meta property="og:image" content="https://mehdi-leqsiouer.github.io/assets/images/og-banner.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mehdi Leqsiouer | Senior / Lead Data Engineer">
+    <meta name="twitter:description" content="7+ years building and operating cloud data platforms on GCP, AWS, and Azure.">
+    <meta name="twitter:image" content="https://mehdi-leqsiouer.github.io/assets/images/og-banner.png">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='sans-serif' font-size='28' font-weight='800'%3EML%3C/text%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         body { background-color: #0f172a; color: #f8fafc; }
-        .gcp-gradient { background: linear-gradient(90deg, #4285F4, #34A853, #FBBC05, #EA4335); height: 4px; }
-        .card { background: #1e293b; border: 1px solid #334155; transition: all 0.3s ease; }
-        .card:hover { border-color: #3b82f6; transform: translateY(-5px); }
-        .logo-circle { width: 32px; height: 32px; border-radius: 9999px; background: white; padding: 4px; object-fit: contain; }
+        .top-accent { background: linear-gradient(90deg, #0ea5e9, #2dd4bf, #3b82f6); height: 3px; }
+        .card { background: #1e293b; border: 1px solid #334155; transition: border-color 0.25s ease, transform 0.25s ease; }
+        .card:hover { border-color: #38bdf8; transform: translateY(-3px); }
     </style>
 </head>
-<body class="font-sans">
+<body class="font-sans antialiased overflow-x-hidden selection:bg-sky-500/30 selection:text-white">
 
-    <div class="gcp-gradient w-full fixed top-0 z-50"></div>
+    <div class="top-accent w-full fixed top-0 z-50"></div>
 
-    <nav class="flex justify-between items-center px-8 py-6 max-w-6xl mx-auto">
-        <div class="text-xl font-bold tracking-tighter text-blue-400">ML.</div>
-        <div class="space-x-8 hidden md:flex text-sm uppercase tracking-widest text-slate-400 font-medium items-center">
-            <a href="#about" class="hover:text-blue-400 transition">About</a>
-            <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
-            <a href="#skills" class="hover:text-blue-400 transition">Stack</a>
-            <a href="./cv-mehdi-leqsiouer.pdf" download="./CVFREE-MehdiLeqsiouer.pdf" class="flex items-center gap-2 bg-slate-800 border border-slate-700 px-4 py-2 rounded-full text-white hover:bg-slate-700 transition shadow-sm">
-                <i class="fas fa-file-download text-blue-400"></i>
-                Download CV
+    <nav class="flex justify-between items-center px-6 md:px-8 py-5 max-w-6xl mx-auto">
+        <a href="#about" class="text-xl font-bold tracking-tight text-sky-400">ML.</a>
+        <div class="hidden md:flex space-x-7 text-sm uppercase tracking-wider text-slate-400 font-medium items-center">
+            <a href="#about" class="hover:text-sky-400 transition">About</a>
+            <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+            <a href="#skills" class="hover:text-sky-400 transition">Stack</a>
+            <a href="#education" class="hover:text-sky-400 transition">Education</a>
+            <a href="./CV-Mehdi-Leqsiouer-EN.pdf" download="CV-Mehdi-Leqsiouer-EN.pdf" class="flex items-center gap-2 bg-slate-800 border border-slate-700 px-4 py-2 rounded-full text-white hover:border-sky-400 transition">
+                <i class="fas fa-file-arrow-down text-sky-400"></i>
+                CV (EN)
             </a>
-            <a href="mailto:leqsiouer.mehdi@outlook.com" class="text-blue-400 border border-blue-400 px-4 py-2 rounded hover:bg-blue-400 hover:text-white transition">Contact</a>
+            <a href="mailto:leqsiouer.mehdi@outlook.com" class="text-sky-400 border border-sky-400/60 px-4 py-2 rounded-full hover:bg-sky-400 hover:text-slate-950 transition">Contact</a>
+        </div>
+        <div class="flex md:hidden items-center gap-2.5 text-xs font-semibold">
+            <a href="./CV-Mehdi-Leqsiouer-EN.pdf" download="CV-Mehdi-Leqsiouer-EN.pdf" class="flex items-center gap-1.5 bg-slate-800 border border-slate-700 px-3 py-1.5 rounded-full text-white">
+                <i class="fas fa-file-arrow-down text-sky-400"></i>
+                CV
+            </a>
+            <a href="mailto:leqsiouer.mehdi@outlook.com" class="text-sky-400 border border-sky-400/60 px-3 py-1.5 rounded-full">Contact</a>
         </div>
     </nav>
 
-    <section id="about" class="max-w-6xl mx-auto px-8 py-20 lg:py-32 flex flex-col md:flex-row items-center gap-12">
+    <section id="about" class="max-w-6xl mx-auto px-6 md:px-8 py-14 lg:py-24 flex flex-col-reverse md:flex-row items-center gap-12">
         <div class="flex-1 space-y-6 text-center md:text-left">
-            <h2 class="text-blue-400 font-mono text-lg italic">Hello, I'm</h2>
-            <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight">Mehdi Leqsiouer</h1>
-            <h3 class="text-2xl md:text-3xl font-bold text-slate-400">Senior Data Engineer Freelance <span class="text-blue-500">@ Servier</span></h3>
-            <p class="text-slate-400 text-lg max-w-xl leading-relaxed">
-                Expert in building high-scale data ecosystems on <strong>Google Cloud Platform</strong>. 
-                I focus on automating infrastructure with <strong>Terraform</strong> and orchestrating complex pipelines with <strong>Airflow</strong>.
+            <p class="text-sky-400 font-mono text-sm tracking-wide">Paris, France · 7+ years of experience</p>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">Mehdi Leqsiouer</h1>
+            <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-slate-300">
+                Senior / Lead Data Engineer <span class="text-sky-400">@ Servier</span>
+            </h2>
+            <p class="text-slate-400 text-base sm:text-lg max-w-xl mx-auto md:mx-0 leading-relaxed">
+                Over the past 7+ years, I have built, migrated, and operated production data platforms for large enterprises (Servier, L'Oréal, Orange, Sanofi, Bpifrance, Nokia), with a strong focus on <strong class="text-slate-200">GCP</strong>, <strong class="text-slate-200">Terraform</strong>, <strong class="text-slate-200">Kubernetes</strong>, <strong class="text-slate-200">dbt</strong>, and <strong class="text-slate-200">Python</strong>.
             </p>
-            <div class="flex flex-wrap gap-4 pt-4 justify-center md:justify-start">
-                <div class="flex items-center gap-2.5 bg-slate-800/50 border border-blue-500/30 px-3.5 py-2 rounded-xl shadow-sm group hover:border-blue-500 transition cursor-default">
-                    <img src="./assets/logos/gcp-ace.png" class="h-6 w-6 rounded-full object-contain" alt="GCP Professional">
-                    <span class="text-xs font-bold text-slate-200 tracking-wide">GCP PROFESSIONAL</span>
-                </div>
-                
-                <div class="flex items-center gap-2.5 bg-slate-800/50 border border-purple-500/30 px-3.5 py-2 rounded-xl shadow-sm group hover:border-purple-500 transition cursor-default">
-                    <img src="./assets/logos/terraform-associate.png" class="h-6 w-6 rounded-full object-contain p-0.5 bg-white" alt="Terraform Associate">
-                    <span class="text-xs font-bold text-slate-200 tracking-wide">TERRAFORM ASSOCIATE</span>
-                </div>
 
-                <div class="flex items-center gap-2.5 bg-slate-800/50 border border-slate-600 px-3.5 py-2 rounded-xl shadow-sm group hover:border-white transition cursor-default">
-                    <img src="./assets/logos/psd1.png" class="h-6 w-6 rounded-full object-contain" alt="SCRUM PSD I">
-                    <span class="text-xs font-bold text-slate-200 tracking-wide">SCRUM PSD I</span>
-                </div>
+            <div class="flex flex-wrap gap-3 pt-2 justify-center md:justify-start">
+                <a href="./CV-Mehdi-Leqsiouer-EN.pdf" download="CV-Mehdi-Leqsiouer-EN.pdf" class="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm px-5 py-2.5 rounded-full transition">
+                    <i class="fas fa-file-arrow-down"></i>
+                    Download CV (EN)
+                </a>
+                <a href="./CV-Mehdi-Leqsiouer-FR.pdf" download="CV-Mehdi-Leqsiouer-FR.pdf" class="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm px-5 py-2.5 rounded-full transition">
+                    <i class="fas fa-file-arrow-down text-sky-400"></i>
+                    CV (FR)
+                </a>
+                <a href="mailto:leqsiouer.mehdi@outlook.com" class="inline-flex items-center gap-2 border border-slate-700 hover:border-sky-400 text-slate-200 font-medium text-sm px-5 py-2.5 rounded-full transition">
+                    <i class="fas fa-envelope text-sky-400"></i>
+                    Email
+                </a>
+            </div>
 
-                <div class="flex items-center gap-2.5 bg-slate-800/50 border border-yellow-500/30 px-3.5 py-2 rounded-xl shadow-sm group hover:border-yellow-500 transition cursor-default">
-                    <img src="./assets/logos/python.png" class="h-6 w-6 rounded-full object-contain p-0.5 bg-white" alt="Python Expert">
-                    <span class="text-xs font-bold text-slate-200 tracking-wide">PYTHON EXPERT</span>
+            <div class="flex flex-wrap gap-3 pt-2 justify-center md:justify-start">
+                <div class="flex items-center gap-2.5 bg-slate-800/60 border border-sky-500/30 px-3.5 py-2 rounded-xl">
+                    <img src="./assets/logos/gcp-ace.png" class="h-6 w-6 rounded-full object-contain" alt="Google Cloud Associate Cloud Engineer">
+                    <span class="text-xs font-semibold text-slate-200">GCP Associate Cloud Engineer</span>
+                </div>
+                <div class="flex items-center gap-2.5 bg-slate-800/60 border border-purple-500/30 px-3.5 py-2 rounded-xl">
+                    <img src="./assets/logos/terraform-associate.png" class="h-6 w-6 rounded-full object-contain p-0.5 bg-white" alt="HashiCorp Terraform Associate">
+                    <span class="text-xs font-semibold text-slate-200">Terraform Associate</span>
+                </div>
+                <div class="flex items-center gap-2.5 bg-slate-800/60 border border-slate-600 px-3.5 py-2 rounded-xl">
+                    <img src="./assets/logos/psd1.png" class="h-6 w-6 rounded-full object-contain" alt="Professional Scrum Developer I">
+                    <span class="text-xs font-semibold text-slate-200">Scrum PSD I</span>
                 </div>
             </div>
-            <div class="flex gap-4 justify-center md:justify-start pt-4 text-2xl text-slate-400">
-                <a href="https://linkedin.com/in/mehdi-leqsiouer" class="hover:text-blue-500 transition"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/mehdi-leqsiouer" class="hover:text-white transition"><i class="fab fa-github"></i></a>
+
+            <div class="flex gap-5 justify-center md:justify-start pt-2 text-2xl text-slate-400">
+                <a href="https://www.linkedin.com/in/mehdi-leqsiouer" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-sky-400 transition">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/Mehdi-Leqsiouer" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-white transition">
+                    <i class="fab fa-github"></i>
+                </a>
             </div>
         </div>
-        <div class="w-64 h-64 md:w-80 md:h-80 relative">
-            <div class="absolute inset-0 bg-blue-500 rounded-2xl rotate-6 opacity-20"></div>
-            <img src="./assets/images/photo_teams.JPG" alt="Mehdi" class="rounded-2xl shadow-2xl relative z-10 w-full h-full object-cover border-2 border-slate-700">
+
+        <div class="w-56 h-56 sm:w-64 sm:h-64 md:w-80 md:h-80 relative shrink-0">
+            <div class="absolute inset-0 bg-sky-500 rounded-2xl rotate-6 opacity-20"></div>
+            <img src="./assets/images/photo_teams.JPG" alt="Mehdi Leqsiouer" class="rounded-2xl shadow-2xl relative z-10 w-full h-full object-cover object-[50%_58%] border-2 border-slate-700">
         </div>
     </section>
 
-    <section id="experience" class="max-w-6xl mx-auto px-8 py-24">
-        <h2 class="text-3xl font-bold mb-16 flex items-center gap-4">
-            <span class="text-blue-500 font-mono text-xl">01.</span> Professional Experience
-            <div class="h-px bg-slate-700 flex-grow"></div>
+    <section id="experience" class="max-w-6xl mx-auto px-6 md:px-8 py-20">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-14 flex items-center gap-4">
+            <span class="text-sky-400 font-mono text-lg sm:text-xl">01.</span> Professional Experience
+            <div class="h-px bg-slate-800 flex-grow"></div>
         </h2>
 
-        <div class="space-y-16">
-            <div class="flex flex-col md:flex-row gap-8 group">
-            <div class="md:w-1/4 text-blue-400 font-mono pt-1 text-sm font-bold tracking-tight">
-                March 2026 — Present
-                <span class="block text-slate-500 font-normal text-xs mt-1 uppercase tracking-widest text-[10px]">Freelance</span>
-            </div>
-            <div class="md:w-3/4 space-y-4 border-l-2 border-blue-500/30 pl-6 pb-8">
-                <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition flex items-center gap-3">
-                    <img src="./assets/logos/servier.svg" class="w-10 h-10 rounded-full bg-white p-1 object-contain border border-slate-700" alt="Servier">
-                    Senior Data Engineer @ Servier
-                </h3>
-                <p class="text-slate-300 font-medium">Finance Data Factory - DataHub</p>
-                <ul class="text-slate-400 space-y-2 list-disc list-inside text-sm leading-relaxed">
-                    <li>Designing and scaling a global **Finance DataHub** on Google Cloud Platform.</li>
-                    <li>Orchestrating complex ingestion pipelines using **Argo Workflows** and Python.</li>
-                    <li>Automating multi-environment infrastructure with **Terraform** (IaC).</li>
-                    <li>Implementing high-volume data ingestion strategies for financial reporting.</li>
-                </ul>
-                <div class="flex flex-wrap gap-2 pt-2">
-                    <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-[10px] uppercase font-bold tracking-wider rounded-full border border-blue-500/20">GCP</span>
-                    <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-[10px] uppercase font-bold tracking-wider rounded-full border border-blue-500/20">Argo Workflows</span>
-                    <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-[10px] uppercase font-bold tracking-wider rounded-full border border-blue-500/20">Terraform</span>
-                    <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-[10px] uppercase font-bold tracking-wider rounded-full border border-blue-500/20">Python</span>
+        <div class="space-y-12">
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 group">
+                <div class="md:w-1/4 text-sky-400 font-mono pt-1 text-sm font-semibold">
+                    Mar 2026 - Present
+                    <span class="block text-slate-500 font-normal text-xs mt-1">Paris Area, France</span>
                 </div>
-            </div>
-        </div>
-            
-            <div class="flex flex-col md:flex-row gap-8 group">
-                <div class="md:w-1/4 text-slate-500 font-mono pt-1 text-sm">Jan 2025 — Mar 2026</div>
-                <div class="md:w-3/4 space-y-4">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition flex items-center gap-3">
-                        <img src="./assets/logos/loreal.svg" class="w-10 h-10 rounded-full bg-white p-1 object-contain border border-slate-700" alt="L'Oréal">
-                        Lead Data Engineer @ L'Oréal
+                <div class="md:w-3/4 space-y-3 border-l-2 border-sky-500/40 pl-6 pb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-sky-400 transition flex items-center gap-3">
+                        <img src="./assets/logos/servier.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Servier">
+                        Senior Data Engineer @ Servier
                     </h3>
-                    <p class="text-slate-400 italic">Tech Lead GCP - CRM Zone Europe</p>
-                    <ul class="text-slate-400 space-y-2 list-disc list-inside">
-                        <li>Piloting 2 offshore teams (GCP & Monitoring).</li>
-                        <li>Ensuring IT service reliability for B2B/B2C CRM ecosystems on GCP.</li>
-                        <li>Automation of incident resolution and advanced monitoring.</li>
+                    <p class="text-slate-300 font-medium text-sm">Finance Data Factory - Global Finance DataHub (GCP)</p>
+                    <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
+                        <li>Built and deployed ingestion pipelines centralizing global financial data (including <strong class="text-slate-200">SAP S/4HANA &amp; SAP ECC</strong>) into BigQuery and GCS.</li>
+                        <li>Set up and optimized workflows using <strong class="text-slate-200">Argo Workflows</strong> on Kubernetes (GKE).</li>
+                        <li>Automated multi-project environments with <strong class="text-slate-200">Terraform</strong> and CI/CD.</li>
+                        <li>Worked with Finance teams on data quality, lineage (<strong class="text-slate-200">DataHub</strong>), and modelling (<strong class="text-slate-200">dbt</strong>).</li>
                     </ul>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">BigQuery</span>
-                        <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Composer (Airflow)</span>
-                        <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Dataflow</span>
-                        <span class="px-3 py-1 bg-blue-500/10 text-blue-400 text-xs rounded-full">Terraform</span>
+                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
+                        Key results: 25+ Argo / dbt pipelines in production, SAP flows centralized across 30+ subsidiaries, provisioning cut under 30 min with Terraform.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-xs">
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">GCP (BigQuery, GCS, GKE)</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Argo Workflows</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Terraform</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">dbt</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">DataHub</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">SAP S/4HANA &amp; ECC</span>
+                        <span class="px-3 py-1 bg-sky-500/10 text-sky-300 rounded-full border border-sky-500/20">Python / PySpark</span>
                     </div>
                 </div>
             </div>
 
-            <div class="flex flex-col md:flex-row gap-8 group">
-                <div class="md:w-1/4 text-slate-500 font-mono pt-1 text-sm">Jan 2024 — Jan 2025</div>
-                <div class="md:w-3/4 space-y-4">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition flex items-center gap-3">
-                        <img src="./assets/logos/orange.svg" class="w-10 h-10 rounded-full bg-white p-1 object-contain border border-slate-700" alt="Orange">
-                        Cloud Data Engineer @ Orange
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 group">
+                <div class="md:w-1/4 text-slate-400 font-mono pt-1 text-sm">
+                    Jan 2025 - Mar 2026
+                    <span class="block text-slate-500 text-xs mt-1">1 yr 3 mos · Paris Area</span>
+                </div>
+                <div class="md:w-3/4 space-y-3 border-l-2 border-slate-700 pl-6 pb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-sky-400 transition flex items-center gap-3">
+                        <img src="./assets/logos/loreal.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="L'Oréal">
+                        Tech Lead Data Engineer @ L'Oréal
                     </h3>
-                    <p class="text-slate-400 italic">AI Empowered Networks Program</p>
-                    <ul class="text-slate-400 space-y-2 list-disc list-inside text-sm leading-relaxed">
-                        <li>Optimized CI/CD pipelines (reduced time by 50%).</li>
-                        <li>100% Infra Migration to Terraform with best practices modules.</li>
-                        <li>Industrialization of MLOps pipelines using Vertex AI.</li>
+                    <p class="text-slate-300 font-medium text-sm">Tech Lead GCP Data Engineer - Europe Zone CRM (B2B &amp; B2C)</p>
+                    <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
+                        <li>Led 2 offshore teams (~10 engineers: 1 GCP Data team and 1 Monitoring team) across European CRM data flows.</li>
+                        <li>Maintained and optimized batch and streaming pipelines on GCP (BigQuery, Dataflow / Beam, Cloud Composer, dbt).</li>
+                        <li>FinOps work: Cloud Composer migration, VM right-sizing, and BigQuery query/cost optimization.</li>
+                        <li>RUN improvements: built proactive monitoring, automated incident resolution, and migrated legacy PowerShell scripts to a centralized API.</li>
                     </ul>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs rounded-full border border-slate-600">Vertex AI</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs rounded-full border border-slate-600">Pub/Sub</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs rounded-full border border-slate-600">GitLab CI</span>
+                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
+                        Key results: 2 offshore teams across 20+ countries, incident resolution time (MTTR) cut by 40%, BigQuery / Dataflow costs reduced by 25%.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-xs">
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">BigQuery</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Composer (Airflow)</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Dataflow (Beam)</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">dbt</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Terraform</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Kubernetes</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">GitLab CI/CD</span>
                     </div>
                 </div>
             </div>
 
-            <div class="flex flex-col md:flex-row gap-8 group">
-                <div class="md:w-1/4 text-slate-500 font-mono pt-1 text-sm">Jul 2022 — Jan 2024</div>
-                <div class="md:w-3/4 space-y-4">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition flex items-center gap-3">
-                        <img src="./assets/logos/sanofi.svg" class="w-10 h-10 rounded-full bg-white p-1 object-contain border border-slate-700" alt="Sanofi">
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 group">
+                <div class="md:w-1/4 text-slate-400 font-mono pt-1 text-sm">
+                    Jan 2024 - Jan 2025
+                    <span class="block text-slate-500 text-xs mt-1">1 yr · Paris Area</span>
+                </div>
+                <div class="md:w-3/4 space-y-3 border-l-2 border-slate-700 pl-6 pb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-sky-400 transition flex items-center gap-3">
+                        <img src="./assets/logos/orange.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Orange">
+                        Senior Cloud Data Engineer @ Orange
+                    </h3>
+                    <p class="text-slate-300 font-medium text-sm">Orange Innovation (DATA &amp; AI) - AI Empowered Networks</p>
+                    <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
+                        <li>Industrialized and deployed AI models with data scientists and researchers to optimize Orange networks worldwide.</li>
+                        <li>Built data and ML pipelines on GCP (Vertex AI, Kubeflow, BigQuery, Cloud Functions, Cloud Run, Pub/Sub, Airflow).</li>
+                        <li>Migrated 100% of infrastructure to Terraform and refactored Terraform modules and GitLab CI/CD pipelines.</li>
+                        <li>Onboarded and mentored 5 Data Engineers through code reviews and pair-programming sessions.</li>
+                    </ul>
+                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
+                        Key results: CI/CD times cut in half, 100% infra migrated to Terraform, pipeline runtimes reduced by 35%, 5 Data Engineers mentored.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-xs">
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Vertex AI</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Kubeflow</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Pub/Sub</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Airflow</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Terraform</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">GitLab CI/CD</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 group">
+                <div class="md:w-1/4 text-slate-400 font-mono pt-1 text-sm">
+                    Jul 2022 - Jan 2024
+                    <span class="block text-slate-500 text-xs mt-1">1.5 yrs · Paris Area</span>
+                </div>
+                <div class="md:w-3/4 space-y-3 border-l-2 border-slate-700 pl-6 pb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-sky-400 transition flex items-center gap-3">
+                        <img src="./assets/logos/sanofi.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Sanofi">
                         Cloud Data Engineer @ Sanofi
                     </h3>
-                    <p class="text-slate-400 italic">AI4Research & Act4Patient</p>
-                    <p class="text-slate-400 text-sm italic">"Refactored backend for resilience, improving model accuracy to 95%."</p>
-                    <div class="flex flex-wrap gap-2 pt-2 text-xs">
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-600">AWS</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-600">Kubernetes</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-600">FastAPI</span>
+                    <p class="text-slate-300 font-medium text-sm">AI4Research &amp; Act4Patient - Scientific Research &amp; Vaccines (Sanofi-Pasteur)</p>
+                    <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
+                        <li>Built retraining, inference, and AI integration pipelines in an international English-speaking team (USA, Canada, France) with Python, PySpark, Databricks, and Kedro.</li>
+                        <li>Rebuilt the backend with FastAPI, Docker, and Kubernetes (AWS), adding unit tests (pytest, TDD/BDD) and Grafana monitoring.</li>
+                    </ul>
+                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
+                        Key results: model accuracy reached 95%, 3x faster retraining and data pipelines after rebuild, time-to-production reduced from weeks to days.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-xs">
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">AWS</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Databricks</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Kubernetes / ArgoCD</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">FastAPI / Kedro</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">GitHub Actions</span>
                     </div>
                 </div>
             </div>
 
-            <div class="flex flex-col md:flex-row gap-8 group">
-                <div class="md:w-1/4 text-slate-500 font-mono pt-1 text-sm">Aug 2019 — Jul 2022</div>
-                <div class="md:w-3/4 space-y-4">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition flex items-center gap-3">
-                        <img src="./assets/logos/sopra.svg" class="w-10 h-10 rounded-full bg-white p-1 object-contain border border-slate-700" alt="Sopra">
-                        Software Engineer @ Sopra Banking
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 group">
+                <div class="md:w-1/4 text-slate-400 font-mono pt-1 text-sm">
+                    Aug 2019 - Jul 2022
+                    <span class="block text-slate-500 text-xs mt-1">3 yrs · Paris Area</span>
+                </div>
+                <div class="md:w-3/4 space-y-3 border-l-2 border-slate-700 pl-6 pb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-sky-400 transition flex items-center gap-3">
+                        <img src="./assets/logos/bpifrance.png" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Bpifrance">
+                        Software Engineer - Backend &amp; Data @ Bpifrance
                     </h3>
-                    <p class="text-slate-400 italic">Financial Systems - Cassiopae (BPI France / Yamaha)</p>
-                    <ul class="text-slate-400 space-y-2 list-disc list-inside text-sm leading-relaxed">
-                        <li>Development and maintenance of complex credit management systems.</li>
-                        <li>High-throughput data messaging integration using Apache Kafka.</li>
-                        <li>Custom backend solutions for tier-1 financial institutions (BPI, SocGen).</li>
+                    <p class="text-slate-300 font-medium text-sm">Cassiopae Financial Platform - Credit &amp; Financing Management</p>
+                    <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
+                        <li>Developed and maintained core backend modules in Java (8, 11, 15), Spring Boot, and Apache Kafka.</li>
+                        <li>Designed and tuned complex SQL queries and PL/SQL packages for high-volume financial operations.</li>
+                        <li>Deployed services on OpenShift / Docker and handed over knowledge to 2 international teams (India, Spain).</li>
                     </ul>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs rounded-full border border-slate-600">Java / Spring Boot</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs rounded-full border border-slate-600">Apache Kafka</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 text-xs rounded-full border border-slate-600">PL/SQL</span>
+                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
+                        Key results: thousands of financial events processed daily via Kafka, zero critical production regressions over 3 years.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-xs">
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Java / Spring Boot</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Apache Kafka</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">SQL / PL/SQL</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">OpenShift / Docker</span>
                     </div>
                 </div>
             </div>
 
-            <div class="flex flex-col md:flex-row gap-8 group">
-                <div class="md:w-1/4 text-slate-500 font-mono pt-1 text-sm">Sep 2018 — Aug 2019</div>
-                <div class="md:w-3/4 space-y-4">
-                    <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition flex items-center gap-3">
-                        <img src="./assets/logos/nokia.svg" class="w-10 h-10 rounded-full bg-white p-1 object-contain border border-slate-700" alt="Nokia">
-                        Data Analyst @ Nokia
+            <div class="flex flex-col md:flex-row gap-6 md:gap-8 group">
+                <div class="md:w-1/4 text-slate-400 font-mono pt-1 text-sm">
+                    Sep 2018 - Aug 2019
+                    <span class="block text-slate-500 text-xs mt-1">1 yr · Paris Area</span>
+                </div>
+                <div class="md:w-3/4 space-y-3 border-l-2 border-slate-700 pl-6 pb-2">
+                    <h3 class="text-xl font-bold text-white group-hover:text-sky-400 transition flex items-center gap-3">
+                        <img src="./assets/logos/nokia.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Nokia">
+                        Data Analyst &amp; Python Developer @ Nokia
                     </h3>
-                    <p class="text-slate-400 italic">Managed Services - Bouygues Telecom Network</p>
-                    <p class="text-blue-400 text-sm font-semibold">🚀 Insight: Automated business processes, saving +€100k annually.</p>
-                    <ul class="text-slate-400 space-y-2 list-disc list-inside text-sm leading-relaxed">
-                        <li>Network data analysis and optimization for major Telco provider.</li>
-                        <li>Development of custom reporting tools and automation scripts.</li>
+                    <p class="text-slate-300 font-medium text-sm">Nokia Managed Services - Telecom Network Supervision (Bouygues Telecom)</p>
+                    <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
+                        <li>Analyzed network data in Python and SQL to track incidents and find optimization opportunities.</li>
+                        <li>Built Python automation tools, modernized SAP BusinessObjects reports, and deployed web apps on Microsoft Azure.</li>
                     </ul>
-                    <div class="flex flex-wrap gap-2 pt-2 text-xs">
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-600">Python</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-600">Azure</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-600">SAP BO</span>
+                    <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
+                        Key results: +€100k in annual savings, 15+ BI reports automated on Azure (~20 hrs/week saved for ops teams).
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-xs">
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Microsoft Azure</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Python</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">SQL</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">SAP BusinessObjects</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="skills" class="bg-slate-900/50 py-24">
-        <div class="max-w-6xl mx-auto px-8">
-            <h2 class="text-3xl font-bold mb-16 flex items-center gap-4">
-                <span class="text-blue-500 font-mono text-xl">02.</span> Technical Stack
+    <section id="skills" class="bg-slate-900/60 py-20 border-y border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-6 md:px-8">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-12 flex items-center gap-4">
+                <span class="text-sky-400 font-mono text-lg sm:text-xl">02.</span> Technical Stack
+                <div class="h-px bg-slate-800 flex-grow"></div>
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="card p-8 rounded-lg">
-                    <h4 class="text-blue-400 font-bold mb-4 uppercase tracking-tighter text-sm">Google Cloud</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">BigQuery, Dataflow, Composer (Airflow), Cloud Run, Pub/Sub, Vertex AI, GCS, IAM.</p>
+                <div class="card p-7 rounded-xl">
+                    <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Cloud &amp; Data Platforms</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        GCP (BigQuery, Dataflow, Composer, Cloud Run, Pub/Sub, Vertex AI, GKE, GCS, IAM), AWS (S3, DocumentDB, ECR), Microsoft Azure, Databricks, Snowflake, SAP (S/4HANA, ECC).
+                    </p>
                 </div>
-                <div class="card p-8 rounded-lg">
-                    <h4 class="text-blue-400 font-bold mb-4 uppercase tracking-tighter text-sm">Data Ops / IaC</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">Terraform (Expert), CI/CD (GitLab, GitHub Actions), Docker, Kubernetes, MLOps, dbt.</p>
+                <div class="card p-7 rounded-xl">
+                    <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Orchestration, IaC &amp; DevOps</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Terraform (multi-project IaC, Shared VPC, VPC-SC), Argo Workflows, Apache Airflow, dbt, Kubernetes, Docker, ArgoCD, GitLab CI/CD, GitHub Actions, Grafana, DataHub.
+                    </p>
                 </div>
-                <div class="card p-8 rounded-lg">
-                    <h4 class="text-blue-400 font-bold mb-4 uppercase tracking-tighter text-sm">Programming</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">Python (Spark, Pandas, Beam), FastAPI, SQL (Advanced PL/SQL), Java, Bash.</p>
+                <div class="card p-7 rounded-xl">
+                    <h3 class="text-sky-400 font-bold mb-3 uppercase tracking-wider text-xs">Engineering &amp; Data Processing</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Python (PySpark, Pandas, Apache Beam, FastAPI, Kedro, pytest), Advanced SQL &amp; PL/SQL, Apache Spark, Apache Kafka, Java / Spring Boot, NoSQL (MongoDB, Elasticsearch).
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="py-12 text-center text-slate-500 text-sm border-t border-slate-800">
-        <p>© 2026 Mehdi Leqsiouer. Built with focus & GCP in mind.</p>
+    <section id="education" class="max-w-6xl mx-auto px-6 md:px-8 py-20">
+        <h2 class="text-2xl sm:text-3xl font-bold mb-12 flex items-center gap-4">
+            <span class="text-sky-400 font-mono text-lg sm:text-xl">03.</span> Education &amp; Languages
+            <div class="h-px bg-slate-800 flex-grow"></div>
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="card p-7 rounded-xl space-y-3">
+                <h3 class="text-lg font-bold text-white">Master's Degree in Computer Engineering</h3>
+                <p class="text-sky-400 text-sm font-medium">ESILV - Leonard de Vinci Graduate School of Engineering (Paris)</p>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Data Engineering &amp; AI specialization: Big Data (Spark, Hadoop), Machine Learning / Deep Learning, Data Warehousing, NoSQL.
+                </p>
+            </div>
+            <div class="card p-7 rounded-xl space-y-3">
+                <h3 class="text-lg font-bold text-white">DUT Computer Science &amp; Languages</h3>
+                <p class="text-sky-400 text-sm font-medium">UVSQ (IUT de Vélizy) - Top of class</p>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    <strong class="text-slate-200">Languages:</strong> French (Native), English (Fluent - TOEIC 890/990).
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-sm border-t border-slate-800">
+        <p>© 2026 Mehdi Leqsiouer · <a href="mailto:leqsiouer.mehdi@outlook.com" class="hover:text-sky-400 transition">leqsiouer.mehdi@outlook.com</a></p>
     </footer>
 
 </body>
