@@ -155,22 +155,22 @@
                     </h3>
                     <p class="text-slate-300 font-medium text-sm">Tech Lead GCP Data Engineer - Europe Zone CRM (B2B &amp; B2C)</p>
                     <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
-                        <li>Led 2 offshore teams (~10 engineers: 1 GCP Data team and 1 Monitoring team) across European CRM data flows.</li>
-                        <li>Maintained and optimized batch and streaming pipelines on GCP (BigQuery, Dataflow / Beam, Cloud Composer, dbt).</li>
-                        <li>FinOps work: Cloud Composer migration, VM right-sizing, and BigQuery query/cost optimization.</li>
-                        <li>RUN improvements: built proactive monitoring, automated incident resolution, and migrated legacy PowerShell scripts to a centralized API.</li>
+                        <li>Led 2 offshore teams (~10 engineers: GCP Data &amp; Monitoring) across 20+ European markets.</li>
+                        <li>Operated dual CRM architectures on GCP: flat-file batch ingestion for B2C and <strong class="text-slate-200">real-time streaming (Pub/Sub + Dataflow / Beam)</strong> for B2B into BigQuery and dbt.</li>
+                        <li>FinOps &amp; serverless modernization: migrated <strong class="text-slate-200">~30 DAGs</strong> from Cloud Composer to <strong class="text-slate-200">Cloud Scheduler + Cloud Workflows + Cloud Run Jobs</strong>, right-sized VMs, and optimized BigQuery.</li>
+                        <li>Observability &amp; RUN: built monitoring across Cloud Monitoring, ELK, and external log-parsing jobs feeding BigQuery + Looker Studio; replaced legacy PowerShell scripts with a centralized <strong class="text-slate-200">FastAPI service on Cloud Run</strong>.</li>
                     </ul>
                     <p class="text-teal-300/90 text-xs sm:text-sm font-medium pt-1">
-                        Key results: 2 offshore teams across 20+ countries, incident resolution time (MTTR) cut by 40%, BigQuery / Dataflow costs reduced by 25%.
+                        Key results: ~30 DAGs migrated to serverless, BigQuery / compute costs cut by 25%, incident resolution time (MTTR) reduced by 40%.
                     </p>
                     <div class="flex flex-wrap gap-2 pt-1 text-xs">
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">BigQuery</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">BigQuery / dbt</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Pub/Sub &amp; Dataflow</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Cloud Run / Workflows / Scheduler</span>
                         <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Composer (Airflow)</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Dataflow (Beam)</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">dbt</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Terraform</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Kubernetes</span>
-                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">GitLab CI/CD</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">FastAPI</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Looker Studio / ELK</span>
+                        <span class="px-3 py-1 bg-slate-800 text-slate-300 rounded-full border border-slate-700">Terraform / GitLab CI</span>
                     </div>
                 </div>
             </div>
@@ -185,9 +185,9 @@
                         <img src="./assets/logos/orange.svg" class="w-10 h-10 rounded-full bg-white p-1.5 object-contain border border-slate-700 shrink-0" alt="Orange">
                         Senior Cloud Data Engineer @ Orange
                     </h3>
-                    <p class="text-slate-300 font-medium text-sm">Orange Innovation (DATA &amp; AI) - AI Empowered Networks</p>
+                    <p class="text-slate-300 font-medium text-sm">Orange Innovation (DATA &amp; AI) - AI Empowered Networks (Predictive Maintenance)</p>
                     <ul class="text-slate-400 space-y-1.5 list-disc list-inside text-sm leading-relaxed">
-                        <li>Industrialized and deployed AI models with data scientists and researchers to optimize Orange networks worldwide.</li>
+                        <li>Industrialized predictive maintenance AI models with data scientists: telecom <strong class="text-slate-200">battery failure &amp; state-of-health prediction</strong> and <strong class="text-slate-200">technical-center temperature forecasting</strong> to trigger preventive HVAC dispatch.</li>
                         <li>Built data and ML pipelines on GCP (Vertex AI, Kubeflow, BigQuery, Cloud Functions, Cloud Run, Pub/Sub, Airflow).</li>
                         <li>Migrated 100% of infrastructure to Terraform and refactored Terraform modules and GitLab CI/CD pipelines.</li>
                         <li>Onboarded and mentored 5 Data Engineers through code reviews and pair-programming sessions.</li>
